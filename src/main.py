@@ -38,4 +38,13 @@ def process_packet(packet):
     else:
         pass  # Остальной трафик не обрабатывается
 
-# TODO: Реализовать реальный перехват сетевого трафика и передачу в process_packet
+
+# Если запускать как основной файл — запускать GUI
+if __name__ == '__main__':
+    import sys
+    from PyQt5.QtWidgets import QApplication
+    from gui import ProxyGUI
+    app = QApplication(sys.argv)
+    gui = ProxyGUI()
+    gui.show()
+    sys.exit(app.exec_())

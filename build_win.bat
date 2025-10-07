@@ -7,7 +7,7 @@ REM pip install -r requirements.txt
 REM pip install pyinstaller
 
 REM Собрать .exe
-pyinstaller src\main.py --onefile
+pyinstaller src\main.py --onefile --noconsole
 
 REM Готовый .exe будет в папке dist
 pause
